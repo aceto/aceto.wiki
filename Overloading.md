@@ -5,7 +5,7 @@ Defined for every context are commands that don't do anything to the stack, amon
 
 - all numeric commands, all literal commands, movement commands (`<>v^NSWE?`)
 - comparison operators: `m`, `w` (within a context), `=`
-- some arithmetic operators: `+`, `*`, `I`, `D`, `!`, `~`
+- some arithmetic operators: `+`, `*`, `I`, `D`, `!`
 - number pushing: `P`, `e`, `R`, `t` (and `T`)
 - I/O: `p`, `r`, `,`, `B`, `n`
 - mode switches: `\\`, `k`, `K`, `X`, `u`, `.`
@@ -15,12 +15,13 @@ Defined for every context are commands that don't do anything to the stack, amon
 - casting operations: `ibf`
 - jumps: `O`, `;`
 - sorting: `gGY`
+- overloaded commands: `F`, `~`
 
 Some of the above aren't completely context-independent, but they don't fully belong in one of the contexts described below:
 
 ### Commands that are only defined for numeric values on the stack:
 
-- `F`, `-`, `%`, `/`, `:`, `c`, `a`, `j`, `A`, `V`, `H`, `z`, `Z`, `y`
+- `-`, `%`, `/`, `:`, `c`, `a`, `j`, `A`, `V`, `H`, `z`, `Z`, `y`
 
 ### Commands that are only defined for stringy values on the stack:
 
