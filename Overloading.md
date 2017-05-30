@@ -15,13 +15,13 @@ Defined for every context are commands that don't do anything to the stack, amon
 - casting operations: `ibf`
 - jumps: `O`, `;`
 - sorting: `gGY`
-- overloaded commands: `F`, `~`, `-`, `:`
+- overloaded commands: `F`, `~`, `-`, `:`, `%`, `/`, `a`
 
 Some of the above aren't completely context-independent, but they don't fully belong in one of the contexts described below:
 
 ### Commands that are only defined for numeric values on the stack:
 
-- `%`, `/`, `c`, `a`, `j`, `A`, `V`, `H`, `z`, `Z`, `y`
+- `c`, `j`, `A`, `V`, `H`, `z`, `Z`, `y`
 
 ### Commands that are only defined for stringy values on the stack:
 
